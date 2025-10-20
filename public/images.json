@@ -1,0 +1,352 @@
+[
+  {
+    "filename": "blue1.jpg",
+    "folder": "non-melanoma",
+    "description": ""
+  },
+  {
+    "filename": "blue2.jpg",
+    "folder": "non-melanoma",
+    "description": ""
+  },
+  {
+    "filename": "blue3.jpg",
+    "folder": "non-melanoma",
+    "description": ""
+  },
+  {
+    "filename": "blue4.jpg",
+    "folder": "non-melanoma",
+    "description": ""
+  },
+  {
+    "filename": "blue5.jpg",
+    "folder": "non-melanoma",
+    "description": ""
+  },
+  {
+    "filename": "blue6.jpg",
+    "folder": "non-melanoma",
+    "description": ""
+  },
+  {
+    "filename": "blue7.jpg",
+    "folder": "non-melanoma",
+    "description": ""
+  },
+  {
+    "filename": "blue8.jpg",
+    "folder": "non-melanoma",
+    "description": ""
+  },
+  {
+    "filename": "blue9.jpg",
+    "folder": "non-melanoma",
+    "description": ""
+  },
+  {
+    "filename": "blue10.jpg",
+    "folder": "non-melanoma",
+    "description": ""
+  },
+  {
+    "filename": "blue11.jpg",
+    "folder": "non-melanoma",
+    "description": ""
+  },
+  {
+    "filename": "blue12.jpg",
+    "folder": "non-melanoma",
+    "description": ""
+  },
+  {
+    "filename": "blue13.jpg",
+    "folder": "non-melanoma",
+    "description": ""
+  },
+  {
+    "filename": "blue14.jpg",
+    "folder": "non-melanoma",
+    "description": ""
+  },
+  {
+    "filename": "blue15.jpg",
+    "folder": "non-melanoma",
+    "description": ""
+  },
+  {
+    "filename": "blue16.jpg",
+    "folder": "non-melanoma",
+    "description": ""
+  },
+  {
+    "filename": "blue17.jpg",
+    "folder": "non-melanoma",
+    "description": ""
+  },
+  {
+    "filename": "blue18.jpg",
+    "folder": "non-melanoma",
+    "description": ""
+  },
+  {
+    "filename": "blue19.jpg",
+    "folder": "non-melanoma",
+    "description": ""
+  },
+  {
+    "filename": "blue20.jpg",
+    "folder": "non-melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red1.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red2.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red3.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red4.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red5.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red6.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red7.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red8.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red9.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red10.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red11.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red12.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red13.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red14.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red15.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red16.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red17.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red18.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red19.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red20.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red21.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red22.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red23.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red24.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red25.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red26.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red27.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red28.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red29.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red30.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red31.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red32.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red33.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red34.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red35.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red36.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red37.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red38.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red39.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red40.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red41.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red42.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red43.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red44.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red45.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red46.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red47.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red48.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red49.jpg",
+    "folder": "melanoma",
+    "description": ""
+  },
+  {
+    "filename": "red50.jpg",
+    "folder": "melanoma",
+    "description": ""
+  }
+]
