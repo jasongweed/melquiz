@@ -2,17 +2,17 @@
   {
     "filename": "blue1.jpg",
     "folder": "non-melanoma",
-    "description": ""
+    "description": "This is a test description for the first image"
   },
   {
     "filename": "blue2.jpg",
     "folder": "non-melanoma",
-    "description": ""
+    "description": "this is b92"
   },
   {
     "filename": "blue3.jpg",
     "folder": "non-melanoma",
-    "description": ""
+    "description": "Description for blue3 image via lookup"
   },
   {
     "filename": "blue4.jpg",
@@ -102,7 +102,7 @@
   {
     "filename": "red1.jpg",
     "folder": "melanoma",
-    "description": ""
+    "description": "this is m1"
   },
   {
     "filename": "red2.jpg",
