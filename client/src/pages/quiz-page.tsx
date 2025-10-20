@@ -21,7 +21,7 @@ export default function QuizPage() {
   const [currentPair, setCurrentPair] = useState<ImagePair | null>(null);
   const [selectedImage, setSelectedImage] = useState<'left' | 'right' | null>(null);
   const [zoomedImage, setZoomedImage] = useState<string | null>(null);
-  const [questionsCount, setQuestionsCount] = useState('10');
+  const [batchNumber, setBatchNumber] = useState('1');
 
   // Load metadata on mount
   useEffect(() => {
@@ -29,16 +29,42 @@ export default function QuizPage() {
       .then(res => res.json())
       .then(data => {
         setMetadata(data);
-        generateNewPair(data);
+        generateNewPair(data, batchNumber);
       })
       .catch(err => console.error('Failed to load metadata:', err));
   }, []);
 
-  const generateNewPair = (data: ImageMetadata[] = metadata) => {
+  // Regenerate pair when batch changes
+  useEffect(() => {
+    if (metadata.length > 0) {
+      generateNewPair(metadata, batchNumber);
+    }
+  }, [batchNumber]);
+
+  const getImagesForBatch = (data: ImageMetadata[], batch: string) => {
+    const batchNum = parseInt(batch);
+    const startIndex = (batchNum - 1) * 5 + 1;
+    const endIndex = batchNum * 5;
+
+    const melanomaImages = data.filter(img => {
+      if (img.folder !== 'melanoma') return false;
+      const num = parseInt(img.filename.replace('red', '').replace('.jpg', ''));
+      return num >= startIndex && num <= endIndex;
+    });
+
+    const nonMelanomaImages = data.filter(img => {
+      if (img.folder !== 'non-melanoma') return false;
+      const num = parseInt(img.filename.replace('blue', '').replace('.jpg', ''));
+      return num >= startIndex && num <= endIndex;
+    });
+
+    return { melanomaImages, nonMelanomaImages };
+  };
+
+  const generateNewPair = (data: ImageMetadata[] = metadata, batch: string = batchNumber) => {
     if (data.length === 0) return;
 
-    const melanomaImages = data.filter(img => img.folder === 'melanoma');
-    const nonMelanomaImages = data.filter(img => img.folder === 'non-melanoma');
+    const { melanomaImages, nonMelanomaImages } = getImagesForBatch(data, batch);
 
     if (melanomaImages.length === 0 || nonMelanomaImages.length === 0) return;
 
@@ -109,22 +135,22 @@ export default function QuizPage() {
           </p>
         </div>
 
-        {/* Dropdown for question count */}
+        {/* Dropdown for batch selection */}
         <div className="space-y-2">
           <label className="text-sm font-medium text-foreground">
-            Number of Questions
+            Select Image Batch
           </label>
-          <Select value={questionsCount} onValueChange={setQuestionsCount}>
+          <Select value={batchNumber} onValueChange={setBatchNumber}>
             <SelectTrigger 
               className="w-full h-12 border-2 border-primary"
-              data-testid="select-question-count"
+              data-testid="select-batch-number"
             >
               <SelectValue />
             </SelectTrigger>
             <SelectContent>
-              {Array.from({ length: 20 }, (_, i) => i + 1).map(num => (
+              {[1, 2, 3, 4].map(num => (
                 <SelectItem key={num} value={String(num)}>
-                  {num}
+                  Batch {num} (Images {(num - 1) * 5 + 1}-{num * 5})
                 </SelectItem>
               ))}
             </SelectContent>
