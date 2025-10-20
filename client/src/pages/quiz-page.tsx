@@ -216,6 +216,17 @@ export default function QuizPage() {
             Next
           </Button>
         </div>
+
+        {/* Admin Link */}
+        <div className="flex justify-center pt-4">
+          <Button
+            variant="outline"
+            onClick={() => window.location.href = '/admin'}
+            data-testid="button-to-admin"
+          >
+            Edit Image Descriptions
+          </Button>
+        </div>
       </Card>
 
       {/* Zoom Modal */}
